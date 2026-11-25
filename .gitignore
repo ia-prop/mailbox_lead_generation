@@ -24,3 +24,42 @@ pi
 
 # CodeGraph index
 .codegraph/
+# >>> ia-prop: agent and local tooling files (keep local, never push) >>>
+/.claude/
+/.pi/
+/.pi-lens/
+/.pi-subagents/
+/.agents/
+/.atl/
+/.codegraph/
+/.kiro/
+/.cursor/
+/.codex/
+/.gemini/
+/.windsurf/
+/.vscode/
+/.idea/
+/.venv/
+venv/
+/odd/
+/design/
+/openspec/
+/CLAUDE.md
+/AGENTS.md
+/GEMINI.md
+/CONTEXTO_VIVO.md
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+*.log
+*.sqlite
+*.sqlite3
+*.dump
+*_backup.*
+filestore/
+.env
+.env.*
+!.env.example
+# <<< ia-prop: agent and local tooling files <<<
